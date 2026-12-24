@@ -98,6 +98,8 @@ To **refresh** the data, first go to **Transform data > Data source settings > C
 
 Power BI Desktop, Power Query, DAX and Microsoft Excel.
 
-## Credits
+## Team
 
-This was a team project. The original repository is [vaseem2006/Housing-Affordability-Analysis](https://github.com/vaseem2006/Housing-Affordability-Analysis).
+- Pratham S
+- Muhammed Vaseem Pallikal
+- Aayush Chougule
